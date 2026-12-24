@@ -10,7 +10,7 @@
     "agentguard": "./src/cli.mjs"
   },
   "scripts": {
-    "test": "node --test tests"
+    "test": "node --test"
   },
   "keywords": [
     "mcp",

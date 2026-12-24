@@ -3,7 +3,7 @@
 ## Runtime & Dependencies
 - Runtime: Node.js `>=22.0.0` with ESM (`"type": "module"`).
 - Strict zero external runtime dependencies (`"dependencies": {}`). Use `node:*` built-in modules only.
-- Test command: `npm test` (`node --test tests`).
+- Test command: `npm test` (`node --test`).
 
 ## Security & MCP Protocol Boundaries
 - Never hardcode credentials, tokens, or private keys in source or test files. Construct test fixtures dynamically.

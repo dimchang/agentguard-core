@@ -1,0 +1,28 @@
+{
+  "name": "agentguard-core",
+  "version": "1.0.0",
+  "description": "AgentGuard Open-Core: Zero-dependency Node.js local AI-coding security scanner & stdio MCP server.",
+  "type": "module",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "bin": {
+    "agentguard": "./src/cli.mjs"
+  },
+  "scripts": {
+    "test": "node --test tests"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "security",
+    "static-analysis",
+    "ai-coding",
+    "cursor",
+    "claude-code",
+    "zero-dependencies",
+    "nodejs"
+  ],
+  "license": "MIT",
+  "dependencies": {}
+}

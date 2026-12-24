@@ -1,0 +1,20 @@
+name: AgentGuard CI Gate
+
+on:
+  push:
+    branches: [ main, master ]
+  pull_request:
+    branches: [ main, master ]
+
+jobs:
+  agentguard-audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Run unit tests
+        run: npm test
+      - name: Run AgentGuard security and AI-readiness gate
+        run: node src/cli.mjs scan . --fail-on high --format md --out agentguard-report.md
